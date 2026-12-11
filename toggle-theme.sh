@@ -12,7 +12,7 @@ fi
 
 if [ "$CURRENT" = "dark" ]; then
     NEW_THEME="light"
-    NEW_ICON="󰌞"
+    NEW_ICON="󰖔"
 else
     NEW_THEME="dark"
     NEW_ICON="󰔎"

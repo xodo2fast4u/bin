@@ -21,7 +21,7 @@ if [ "$mode" = "light" ]; then
     gsettings set org.gnome.desktop.interface color-scheme prefer-light 2>/dev/null || true
     cp "$wofi/style-light.css" "$wofi/style.css"
 else
-    set_key "$g3/settings.ini" gtk-theme-name Default
+    set_key "$g3/settings.ini" gtk-theme-name Adwaita
     set_key "$g4/settings.ini" gtk-theme-name Adwaita
     set_key "$g3/settings.ini" gtk-application-prefer-dark-theme 1
     set_key "$g4/settings.ini" gtk-application-prefer-dark-theme 1
